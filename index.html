@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palit page template ito</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="page"></div>
+    <template id="student">
+        <header><div class="image"><img src="R.png"><h2>ARELLANO UNIVERSITY JOSE RIZAL CAMPUS</h2><img src="C.png"></div></header>
+        <div class="stu">
+            <form id="dent">
+            <h2 id="st">Student</h2>
+            <label for="btn1">For Student:</label>
+            <button id="btn1" onclick="loadPage('home')">Start</button><br><br>
+            <label for="btn2">For Admin Only:</label>
+            <button id="btn2" onclick="loadPage('admin')">ADMIN KEY</p></button>
+        </form>
+        </div>
+    </template>
+
+    <template id="admin">
+         <header><div class="image"><img src="R.png"><h2>ARELLANO UNIVERSITY JOSE RIZAL CAMPUS</h2><img src="C.png"></div></header>
+        <div class="stu">
+            <form id="dent">
+            <h2 id="st">Admin</h2>
+            <label for="password">ADMIN KEY:</label><br><br>
+            <input type="password" form="password" placeholder="  Type Password"><br><br>
+            <a target="_blank" href="adminpage.html">START</a>
+        </form>
+        </div>
+    </template>
+
+    <template id="home">
+        <nav>
+            <div class="navi">
+            <button>Ground Floor</button>
+            <button onclick="loadPage('secondfloor')">Second Floor</button>
+            <button onclick="loadPage('thirdfloor')">Third Floor</button>
+            <button onclick="loadPage('fourthfloor')">Fourth Floor</button>
+            <button onclick="loadPage('searchbar')">🔎Search</button>
+            <button>360 View</button>
+            </div>
+        </nav>
+
+<img id="map" src="f1.jpg" usemap="#image-map">
+
+<map name="image-map">
+    <area target="_blank" alt="NF 101 Chemistry Laboratory" title="NF 101 Chemistry Laboratory" href="CHEMISTRYR.JPG" coords="119,55,237,66,230,170,110,159" shape="poly">
+     <area target="" alt="STO" title="STO" href="stockroom.JPG" coords="104,167,225,175,225,216,97,208" shape="poly">
+    <area target="" alt="Comport Room" title="Comport Room" href="CR.JPG" coords="249,67,298,71,298,111,243,107" shape="poly">
+    <area target="" alt="Hot kitchen" title="Hot kitchen" href="HK.JPG" coords="316,73,399,82,390,187,305,180" shape="poly">
+    <area target="" alt="Asian Kitchen " title="Asian Kitchen " href="AK.JPG" coords="413,82,433,83,426,192,403,187" shape="poly">
+    <area target="" alt="Cold kitchen" title="Cold kitchen" href="" coords="446,85,469,85,462,193,436,191" shape="poly">
+    <area target="" alt="Function Room" title="Function Room" href="FUNCR.JPG" coords="485,88,564,94,558,199,476,193" shape="poly">
+    <area target="" alt="Guest Room" title="Guest Room" href="GUESTR.JPG" coords="576,95,607,98,598,205,565,201" shape="poly">
+    <area target="" alt="STO" title="STO" href="STOCK1.JPG" coords="616,97,658,100,646,206,607,206" shape="poly">
+    <area target="" alt="Mock travel Offce" title="Mock travel Offce" href="MTO.JPG" coords="738,108,785,110,780,196,731,190" shape="poly">
+    <area target="" alt="Record Section" title="Record Section" href="RECORS.JPG" coords="793,112,906,123,899,207,786,196" shape="poly">
+    <area target="" alt="Office Of Elementary Principal" title="Office Of Elementary Principal" href="OEP.JPG" coords="914,127,957,128,954,213,908,207" shape="poly">
+    <area target="" alt="NF 109 Chemistry" title="NF 109 Chemistry" href="" coords="1085,32,1152,30,1153,112,1085,114" shape="poly">
+    <area target="" alt="NF 110 Biology " title="NF 110 Biology " href="BIO.JPG" coords="1163,35,1236,30,1241,117,1164,114" shape="poly">
+    <area target="" alt="NF 111 Physical Laboratory" title="NF 111 Physical Laboratory" href="" coords="1247,32,1316,33,1321,116,1246,116" shape="poly">
+    <area target="" alt="Accredation RM" title="Accredation RM" href="ACCREDITATION.JPG" coords="1187,265,1248,265,1248,315,1187,317" shape="poly">
+    <area target="" alt="MB 102" title="MB 102" href="MB102.JPG" coords="1182,329,1189,473,1253,475,1251,327" shape="poly">
+    <area target="" alt="MB 101" title="MB 101" href="MB101.JPG" coords="1186,480,1247,481,1250,638,1184,637" shape="poly">
+    <area target="" alt="Canteen" title="Canteen" href="CANTEEN2.JPG" coords="1186,650,1245,649,1250,757,1187,759" shape="poly">
+    <area target="" alt="TLE Room" title="TLE Room" href="TLE.JPG" coords="903,409,1048,408,1047,474,903,474" shape="poly">
+    <area target="" alt="NB 102" title="NB 102" href="NB101.JPG" coords="903,496,991,496,992,641,901,646" shape="poly">
+    <area target="" alt="NB 101" title="NB 101" href="NB101.JPG" coords="903,654,988,652,992,816,903,819" shape="poly">
+    <area target="" alt="Store" title="Store" href="" coords="806,293,870,289,871,324,804,327" shape="poly">
+    <area target="" alt="BA 101 Midwifery" title="BA 101 Midwifery" href="BA101 MIDWWIFERY.JPG" coords="799,408,876,406,877,528,799,528" shape="poly">
+    <area target="" alt="BA 102 Audio Visual Room" title="BA 102 Audio Visual Room" href="AUDIO.JPG" coords="798,536,876,532,873,679,799,677" shape="poly">
+    <area target="" alt="BA 103 Junior High Faculty" title="BA 103 Junior High Faculty" href="JGF.JPG" coords="799,683,876,683,877,821,799,817" shape="poly">
+    <area target="" alt="SHS 110" title="SHS 110" href="" coords="1162,886,1247,880,1248,987,1156,983" shape="poly">
+    <area target="" alt="SHS 109" title="SHS 109" href="" coords="1048,885,1146,883,1147,985,1048,983" shape="poly">
+    <area target="" alt="SHS 108" title="SHS 108" href="" coords="938,885,1040,879,1041,982,942,984" shape="poly">
+    <area target="" alt="SHS 107" title="SHS 107" href="" coords="846,882,930,881,931,981,852,984" shape="poly">
+    <area target="" alt="SHS 106" title="SHS 106" href="" coords="756,880,840,880,840,985,756,983" shape="poly">
+    <area target="" alt="SHS 105" title="SHS 105" href="" coords="659,882,747,882,747,984,658,982" shape="poly">
+    <area target="" alt="Office Of The Vice Principal" title="Office Of The Vice Principal" href="" coords="573,883,646,882,646,982,574,983" shape="poly">
+    <area target="" alt="Clinic" title="Clinic" href="" coords="482,882,562,878,560,982,485,986" shape="poly">
+    <area target="" alt="Senior High School Faculty" title="Senior High School Faculty" href="" coords="401,878,468,878,473,986,401,986" shape="poly">
+    <area target="" alt="Office Of The High School Principal" title="Office Of The High School Principal" href="" coords="316,881,388,881,390,986,315,984" shape="poly">
+    <area target="" alt="Guard House" title="Guard House" href="" coords="193,880,243,876,248,984,190,984" shape="poly">
+    <area target="" alt="Main Gate" title="Main Gate" href="" coords="120,879,177,877,180,990,121,996" shape="poly">
+    <area target="" alt="Canteen" title="Canteen" href="" coords="35,834,104,834,109,986,36,984" shape="poly">
+    <area target="" alt="NCB 101" title="NCB 101" href="" coords="37,617,97,616,100,762,36,762" shape="poly">
+    <area target="" alt="Bursar " title="Bursar " href="" coords="225,297,324,297,324,389,229,387" shape="poly">
+    <area target="" alt="Guidance Office" title="Guidance Office" href="" coords="332,299,426,296,430,386,330,388" shape="poly">
+    <area target="" alt="DigiCom" title="DigiCom" href="" coords="433,300,474,296,479,388,436,390" shape="poly">
+    <area target="" alt="OSA" title="OSA" href="" coords="487,302,531,298,529,388,487,389" shape="poly">
+    <area target="" alt="Canteen" title="Canteen" href="" coords="537,303,603,298,607,386,537,388" shape="poly">
+    <area target="" alt="STO" title="STO" href="" coords="637,300,677,300,677,386,635,385" shape="poly">
+    <area target="" alt="Power RM" title="Power RM" href="" coords="637,650,676,650,677,731,637,731" shape="poly">
+    <area target="" alt="NF 108 Science Laboratory Stock Room" title="NF 108 Science Laboratory Stock Room" href="" coords="1010,32,1076,33,1074,113,1010,112" shape="poly">
+    <area target="" alt="Stage" title="Stage" href="" coords="462,438,608,470,607,645,486,658,407,638,333,525" shape="poly">
+</map>
+</div>
+    </template>
+
+    <template id="secondfloor">
+         <nav>
+            <div class="navi">
+            <button onclick="loadPage('home')">Ground Floor</button>
+            <button>Second Floor</button>
+            <button onclick="loadPage('thirdfloor')">Third Floor</button>
+            <button onclick="loadPage('fourthfloor')">Fourth Floor</button>
+            <button>360 View</button>
+            <button onclick="loadPage('searchbar')">🔎Search</button>
+            </div>
+        </nav>
+
+        <!-- Image Map Generated by http://www.image-map.net/ -->
+<img id="map" src="f3.jpg" usemap="#image-map">
+
+<map name="image-map">
+    <area target="" alt="NF 201 Computer Lab" title="NF 201 Computer Lab" href="" coords="110,36,230,41,218,203,98,189" shape="poly">
+    <area target="" alt="NF 202 Computer Lab" title="NF 202 Computer Lab" href="" coords="305,53,381,56,371,170,298,166" shape="poly">
+    <area target="" alt="College Library" title="College Library" href="" coords="751,93,969,112,964,194,743,173" shape="poly">
+    <area target="" alt="NF 208 Dean's office" title="NF 208 Dean's office" href="" coords="998,7,1001,96,1076,100,1074,11" shape="poly">
+    <area target="" alt="NF 209" title="NF 209" href="" coords="1085,10,1162,7,1164,92,1086,98" shape="poly">
+    <area target="" alt="NF 210" title="NF 210" href="" coords="1174,14,1257,8,1259,97,1175,94" shape="poly">
+    <area target="" alt="NF 211" title="NF 211" href="" coords="1273,11,1344,10,1344,94,1270,97" shape="poly">
+    <area target="" alt="Accredation RM" title="Accredation RM" href="" coords="1202,231,1281,230,1281,269,1207,269" shape="poly">
+    <area target="" alt="Server Room " title="Server Room " href="" coords="1207,276,1280,274,1284,307,1208,306" shape="poly">
+    <area target="" alt="MB 203" title="MB 203" href="" coords="1213,318,1278,314,1279,461,1213,466" shape="poly">
+    <area target="" alt="MB 202" title="MB 202" href="" coords="1214,478,1275,476,1279,638,1214,636" shape="poly">
+    <area target="" alt="MB 201" title="MB 201" href="" coords="1212,647,1278,648,1281,766,1210,768" shape="poly">
+    <area target="" alt="Elementary Library" title="Elementary Library" href="" coords="1073,893,1275,998" shape="rect">
+    <area target="" alt="NB 202" title="NB 202" href="" coords="921,493,1010,643" shape="rect">
+    <area target="" alt="NB 201" title="NB 201" href="" coords="919,653,1012,830" shape="rect">
+    <area target="" alt="High School Library" title="High School Library" href="" coords="814,407,897,833" shape="rect">
+    <area target="" alt="Office Of The AVP" title="Office Of The AVP" href="" coords="812,266,895,396" shape="rect">
+    <area target="" alt="SHS 210" title="SHS 210" href="" coords="958,891,1064,998" shape="rect">
+    <area target="" alt="SHS 209" title="SHS 209" href="" coords="867,892,946,1000" shape="rect">
+    <area target="" alt="SHS 208" title="SHS 208" href="" coords="771,892,852,1000" shape="rect">
+    <area target="" alt="SHS 207" title="SHS 207" href="" coords="669,894,757,999" shape="rect">
+    <area target="" alt="SHS 206" title="SHS 206" href="" coords="580,892,655,997" shape="rect">
+    <area target="" alt="SHS 205" title="SHS 205" href="" coords="486,893,570,999" shape="rect">
+    <area target="" alt="SHS 204" title="SHS 204" href="" coords="402,893,475,998" shape="rect">
+    <area target="" alt="SHS 203" title="SHS 203" href="" coords="314,891,390,999" shape="rect">
+    <area target="" alt="SHS 201" title="SHS 201" href="" coords="143,891,244,999" shape="rect">
+    <area target="" alt="SHS 200" title="SHS 200" href="" coords="29,893,131,998" shape="rect">
+    <area target="" alt="NCB 201" title="NCB 201" href="" coords="25,616,92,766" shape="rect">
+    <area target="" alt="CB 201" title="CB 201" href="" coords="529,293,607,397" shape="rect">
+    <area target="" alt="CB 202" title="CB 202" href="" coords="451,291,519,397" shape="rect">
+    <area target="" alt="CB 203" title="CB 203" href="" coords="359,287,440,397" shape="rect">
+    <area target="" alt="CB 204" title="CB 204" href="" coords="279,290,352,399" shape="rect">
+    <area target="" alt="CB 205" title="CB 205" href="" coords="277,625,352,737" shape="rect">
+    <area target="" alt="CB 206" title="CB 206" href="" coords="363,631,443,735" shape="rect">
+    <area target="" alt="CB 207" title="CB 207" href="" coords="451,629,523,735" shape="rect">
+    <area target="" alt="CB 208" title="CB 208" href="" coords="531,632,607,740" shape="rect">
+    <area target="" alt="CB 209" title="CB 209" href="" coords="269,458,358,567" shape="rect">
+    <area target="" alt="CB 210" title="CB 210" href="" coords="363,457,444,567" shape="rect">
+    <area target="" alt="CB 211" title="CB 211" href="" coords="507,457,608,569" shape="rect">
+    <area target="" alt="NF 203" title="NF 203" href="" coords="393,61,474,68,463,180,382,172" shape="poly">
+    <area target="" alt="NF 204" title="NF 204" href="" coords="487,68,574,76,564,187,475,178" shape="poly">
+    <area target="" alt="NF 205" title="NF 205" href="" coords="588,77,664,84,657,193,577,188" shape="poly">
+</map>
+    </template>
+
+    <template id="thirdfloor">
+         <nav>
+            <div class="navi">
+            <button onclick="loadPage('home')">Ground Floor</button>
+            <button onclick="loadPage('secondfloor')">Second Floor</button>
+            <button>Third Floor</button>
+            <button onclick="loadPage('fourthfloor')">Fourth Floor</button>
+            <button onclick="loadPage('searchbar')">🔎Search</button>
+            <button>360 View</button>
+            </div>
+        </nav>
+        <!-- Image Map Generated by http://www.image-map.net/ -->
+<img id="map" src="f2.jpg" usemap="#image-map">
+
+<map name="image-map">
+    <area target="" alt="MB 303" title="MB 303" href="MB303.JPG" coords="1290,99,1365,283" shape="rect">
+    <area target="" alt="MB 302" title="MB 302" href="MB302.JPG" coords="1288,295,1365,493" shape="rect">
+    <area target="" alt="MB 301" title="MB 301" href="MB301.JPG" coords="1290,507,1366,661" shape="rect">
+    <area target="" alt="SHS 311" title="SHS 311" href="SHS311.JPG" coords="1260,800,1365,917" shape="rect">
+    <area target="" alt="SHS 310" title="SHS 310" href="SHS310.JPG" coords="1146,800,1249,917" shape="rect">
+    <area target="" alt="SHS 309" title="SHS 309" href="SHS309.JPG" coords="1022,801,1136,914" shape="rect">
+    <area target="" alt="SHS 308" title="SHS 308" href="SHS308.JPG" coords="915,800,1010,919" shape="rect">
+    <area target="" alt="SHS 307" title="SHS 307" href="" coords="813,798,909,920" shape="rect">
+    <area target="" alt="SHS 306" title="SHS 306" href="" coords="707,803,803,919" shape="rect">
+    <area target="" alt="SHS 305" title="SHS 305" href="" coords="611,798,696,917" shape="rect">
+    <area target="" alt="SHS 304" title="SHS 304" href="" coords="513,803,602,920" shape="rect">
+    <area target="" alt="SHS 303" title="SHS 303" href="" coords="415,798,502,915" shape="rect">
+    <area target="" alt="SHS 302" title="SHS 302" href="" coords="324,800,406,917" shape="rect">
+    <area target="" alt="SHS 301" title="SHS 301" href="" coords="139,801,247,915" shape="rect">
+    <area target="" alt="SHS 300" title="SHS 300" href="" coords="11,798,128,915" shape="rect">
+    <area target="" alt="NCB 301" title="NCB 301" href="" coords="15,505,86,670" shape="rect">
+    <area target="" alt="CB 301" title="CB 301" href="" coords="554,128,641,269" shape="rect">
+    <area target="" alt="CB 302" title="CB 302" href="" coords="470,122,543,269" shape="rect">
+    <area target="" alt="CB 303" title="CB 303" href="" coords="370,120,463,269" shape="rect">
+    <area target="" alt="CB 304" title="CB 304" href="" coords="286,123,364,267" shape="rect">
+    <area target="" alt="CB 305" title="CB 305" href="" coords="283,518,364,663" shape="rect">
+    <area target="" alt="CB 306" title="CB 306" href="" coords="374,518,463,660" shape="rect">
+    <area target="" alt="CB 307" title="CB 307" href="" coords="470,518,549,660" shape="rect">
+    <area target="" alt="CB 308" title="CB 308" href="" coords="554,518,641,663" shape="rect">
+    <area target="" alt="CB 309 Defense Tactical Room" title="CB 309 Defense Tactical Room" href="" coords="272,328,370,452" shape="rect">
+    <area target="" alt="CB 310 COURT ROOM" title="CB 310 COURT ROOM" href="" coords="375,331,466,454" shape="rect">
+    <area target="" alt="CB 311 " title="CB 311 " href="" coords="531,333,638,458" shape="rect">
+</map>
+    </template>
+
+    <template id="fourthfloor">
+        <nav>
+            <div class="navi">
+            <button onclick="loadPage('home')">Ground Floor</button>
+            <button onclick="loadPage('secondfloor')">Second Floor</button>
+            <button onclick="loadPage('thirdfloor')">Third Floor</button>
+            <button>Fourth Floor</button>
+            <button onclick="loadPage('searchbar')">🔎Search</button>
+            <button>360 View</button>
+            </div>
+        </nav>
+        <!-- Image Map Generated by http://www.image-map.net/ -->
+<img id="map" src="f4.jpg" usemap="#image-map">
+
+<map name="image-map">
+    <area target="" alt="Bench" title="Bench" href="" coords="699,699,1113,881" shape="rect">
+    <area target="" alt="Booth" title="Booth" href="" coords="616,18,930,135" shape="rect">
+    <area target="" alt="Court" title="Court" href="" coords="502,225,1065,670" shape="rect">
+    <area target="" alt="NCB 401" title="NCB 401" href="" coords="100,623,225,898" shape="rect">
+</map>
+    </template>
+
+    <template id="searchbar">
+        <nav>
+            <div class="navi">
+            <button onclick="loadPage('home')">Ground Floor</button>
+            <button onclick="loadPage('secondfloor')">Second Floor</button>
+            <button onclick="loadPage('thirdfloor')">Third Floor</button>
+            <button>Fourth Floor</button>
+            <button onclick="loadPage('searchbar')">🔎Search</button>
+            <button>360 View</button>
+            </div>
+        </nav>
+       <div class="ser"><h3>Search Any Room Here</h3></div>
+    <div class="searchb">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Type to search..."
+        onkeyup="searchItem()">
+</div>
+<div class="room-container">
+    <div id="mb101"><img src="MB101.JPG"><p>MB 101</p></div>
+    <div id="mb102"><img src="MB102.JPG"><p>MB 102</p></div>
+    <div id="mb301"><img src="MB301.JPG"><p>MB 301</p></div>
+    <div id="mb302"><img src="MB302.JPG"><p>MB 302</p></div>
+    <div id="mb303"><img src="MB303.JPG"><p>MB 303</p></div>
+    <div id="sto"><img src="stockroom.JPG"><p>STO</p></div>
+    <div id="nf108_biology"><img src="BIO.JPG">NF108 Biology</div>
+    <div id="ba101_midwifery"><img src="BA101 MIDWWIFERY.JPG"><p>BA 101 Midwifery</p></div>
+    <div id="guest_room"><img src="GUESTR.JPG"><p>Guest Room</p></div>
+    <div id="hot_kitchen"><img src="HK.JPG"><p>Hot Kitchen</p></div>
+</div>
+
+    </template>
+
+    <script src="script.js"></script>
+    <script src="script2.js"></script>
+</body>
+</html>

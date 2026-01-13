@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Import Image</title>
+</head>
+<body>
+
+  <h2>Import Image</h2>
+
+  <input type="file" accept="image/*" onchange="loadImage(event)">
+  <br><br>
+
+  <img id="preview" width="300">
+  <br><br>
+
+  <button onclick="sendImage()">Send Image</button>
+  <button onclick="deleteImage()">Delete Image</button>
+
+  <script src="script3.js"></script>
+ 
+</body>
+</html>
+
+<!--h2>Image Container</h2>
+
+  <img id="myImage" width="300">
+  <br><br>
+  
+  <script>let savedImage = localStorage.getItem("image");
+
+if (savedImage) {
+  document.getElementById("myImage").src = savedImage;
+}-->

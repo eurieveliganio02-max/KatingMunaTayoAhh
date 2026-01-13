@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Multi Image Upload</title>
+  <style>
+    img {
+      width: 200px;
+      border: 2px solid #000;
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Upload Images</h2>
+
+  <div>
+    <h3>Slot 1</h3>
+    <input type="file" accept="image/*" onchange="loadImage(event, 1)">
+    <br>
+    <img id="hh"/>
+    <br>
+    <button onclick="saveImage(1)">Save</button>
+    <button onclick="deleteImage(1)">Delete</button>
+  </div>
+
+  <script src="import.js"></script>
+
+</body>
+</html>
